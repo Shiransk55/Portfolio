@@ -28,7 +28,7 @@
     <div class="container">
       <span class="eyebrow">Portfolio</span>
       <h1>Things I've <span class="grad">built</span></h1>
-      <p>AI, data and full-stack projects, from healthcare and surveillance to career guidance and web platforms.</p>
+      <p>AI and full-stack projects, from healthcare and surveillance to career guidance and web platforms. Personal projects were built by me alone; group projects were built with a team.</p>
     </div>
   </section>
 
@@ -39,86 +39,94 @@
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="ai">AI / ML</button>
         <button class="filter-btn" data-filter="web">Web (Django)</button>
-        <button class="filter-btn" data-filter="data">Data Analytics</button>
+        <button class="filter-btn" data-filter="own">Personal</button>
+        <button class="filter-btn" data-filter="group">Group</button>
       </div>
 
-      <!--
-        TODO: These descriptions are based on project names only. Edit the text, tech chips
-        and links so they match what each project really does.
-        Replace href="#" with your GitHub repo or live demo URLs.
-      -->
       <div class="projects-grid">
 
-        <article class="project reveal" data-cat="ai">
-          <div class="tag-cat">AI / ML</div>
-          <h3>AI Career Guidance System</h3>
-          <p>An AI-powered system that helps students and job seekers discover suitable career paths based on their skills and interests.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">Machine Learning</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live demo &#8599;</a></div>
+        <!-- ===== PERSONAL PROJECTS ===== -->
+
+        <article class="project reveal" data-cat="ai own">
+          <div class="tag-row"><div class="tag-cat">AI / Surveillance</div><span class="badge own">Personal</span></div>
+          <h3>Road Surveillance System</h3>
+          <p>Detects road accidents and street fights from surveillance footage, extracts license plates and tracks vehicles across multiple cameras in a web dashboard. Built with a Django dashboard, REST callback APIs and an async GPU inference server.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">YOLOv8</span><span class="chip">EasyOCR</span><span class="chip">OpenCV</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Road-Surveillance/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
         </article>
 
-        <article class="project reveal" data-cat="ai">
-          <div class="tag-cat">AI / Healthcare</div>
-          <h3>AI-Powered Alzheimer's Care</h3>
-          <p>An AI-driven care assistant designed to support Alzheimer's patients and the people who look after them.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">AI</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live demo &#8599;</a></div>
+        <article class="project reveal" data-cat="ai own">
+          <div class="tag-row"><div class="tag-cat">AI / Surveillance</div><span class="badge own">Personal</span></div>
+          <h3>Home Surveillance &amp; Theft Detection (SentinelAI)</h3>
+          <p>Monitors live video in real time to detect people and recognise theft activity, then sends email alerts with image evidence. Fine-tuned a VideoMAE model on a custom normal/theft dataset and paired it with YOLOv8 person detection.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">VideoMAE</span><span class="chip">YOLOv8</span><span class="chip">OpenCV</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Home-Surveillance/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
         </article>
 
-        <article class="project reveal" data-cat="ai web">
-          <div class="tag-cat">AI / Healthcare</div>
-          <h3>Mental Healthcare</h3>
-          <p>A mental wellness platform that brings support resources and intelligent assistance into one place.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live demo &#8599;</a></div>
-        </article>
-
-        <article class="project reveal" data-cat="ai web">
-          <div class="tag-cat">Healthcare / NFC</div>
-          <h3>Smart Health Management with NFC</h3>
-          <p>A health management system that uses NFC to give quick access to patient health information.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">NFC</span><span class="chip">Django</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live demo &#8599;</a></div>
-        </article>
-
-        <article class="project reveal" data-cat="ai">
-          <div class="tag-cat">AI / Surveillance</div>
-          <h3>Road Surveillance</h3>
-          <p>A road monitoring project that applies AI to help observe and analyse road activity.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">AI</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live demo &#8599;</a></div>
-        </article>
-
-        <article class="project reveal" data-cat="web">
-          <div class="tag-cat">Web / Django</div>
+        <article class="project reveal" data-cat="web own">
+          <div class="tag-row"><div class="tag-cat">Web / Django</div><span class="badge own">Personal</span></div>
           <h3>Justice System (FIR)</h3>
-          <p>A web platform for filing and managing FIRs digitally, making the process simpler and more transparent.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live demo &#8599;</a></div>
+          <p>A web platform where citizens report crimes and track cases, police officers investigate FIRs and manage criminal records, and admins verify complaints. Includes OTP email password recovery and Chart.js case dashboards.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">SQLite</span><span class="chip">Chart.js</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Justice-System/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
         </article>
 
-        <article class="project reveal" data-cat="data">
-          <div class="tag-cat">Data Analytics</div>
-          <h3>Sales Analysis</h3>
-          <p>An analysis of sales data to uncover trends and insights that support better business decisions.</p>
-          <div class="chips"><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Report &#8599;</a></div>
+        <article class="project reveal" data-cat="web own">
+          <div class="tag-row"><div class="tag-cat">Web / Django</div><span class="badge own">Personal</span></div>
+          <h3>Mail System</h3>
+          <p>A Gmail-inspired webmail client that signs in with Google OAuth and uses the Gmail API to read, organise and send email, with a custom rich-text compose editor.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Gmail API</span><span class="chip">jQuery</span><span class="chip">Bootstrap</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Mail-System/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
         </article>
 
-        <article class="project reveal" data-cat="web">
-          <div class="tag-cat">Web / Django</div>
-          <h3>JAS Combat Studio Website</h3>
-          <p>A fully functional, dynamic website for a martial arts club with martial arts details, membership registration, event announcements and an online notice board.</p>
-          <div class="chips"><span class="chip">Django</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live site &#8599;</a></div>
+        <article class="project reveal" data-cat="web own">
+          <div class="tag-row"><div class="tag-cat">Web / Django</div><span class="badge own">Personal</span></div>
+          <h3>Scope India Student &amp; Course Portal</h3>
+          <p>A training institute portal where students explore IT courses, register, enrol and manage their profile, with email OTP password reset and live AJAX course search.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">AJAX</span><span class="chip">Bootstrap</span><span class="chip">jQuery</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Scope%20India/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
         </article>
 
-        <article class="project reveal" data-cat="web">
-          <div class="tag-cat">Web / Django</div>
-          <h3>Scope India Website</h3>
-          <p>A fully functional, dynamic website for an educational institution with course management, student registration, event announcements and an online notice board.</p>
-          <div class="chips"><span class="chip">Django</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
-          <div class="project-links"><a href="#">GitHub &#8599;</a><a href="#">Live site &#8599;</a></div>
+        <!-- ===== GROUP PROJECTS ===== -->
+
+        <article class="project reveal" data-cat="ai group">
+          <div class="tag-row"><div class="tag-cat">AI / ML</div><span class="badge">Group</span></div>
+          <h3>AI Career Guidance System</h3>
+          <p>Recommends personalised career paths to students using AI embeddings, closes skill gaps with roadmaps, and connects students with counsellors and hiring companies through role-based portals.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">SBERT</span><span class="chip">Scikit-learn</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/AI-Carrer-Guidance/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
+        </article>
+
+        <article class="project reveal" data-cat="ai group">
+          <div class="tag-row"><div class="tag-cat">AI / Healthcare</div><span class="badge">Group</span></div>
+          <h3>AI-Powered Alzheimer's Care (MemoryAI)</h3>
+          <p>Helps Alzheimer's patients recognise familiar faces in real time, stay inside a GPS safe boundary and follow medication schedules with voice and visual alerts, plus a caregiver dashboard.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">face_recognition</span><span class="chip">OpenCV</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/AI-Powered%20Alzheimer/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
+        </article>
+
+        <article class="project reveal" data-cat="ai group">
+          <div class="tag-row"><div class="tag-cat">AI / Healthcare</div><span class="badge">Group</span></div>
+          <h3>Mental Healthcare (MindCare AI)</h3>
+          <p>A 24/7 mental wellness chatbot and installable PWA that reads mood from text and webcam expressions, offers calming support and wellness videos, and raises crisis alerts to emergency contacts.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Transformers</span><span class="chip">DeepFace</span><span class="chip">PWA</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Mental-Health-Care/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
+        </article>
+
+        <article class="project reveal" data-cat="ai web group">
+          <div class="tag-row"><div class="tag-cat">Healthcare / NFC</div><span class="badge">Group</span></div>
+          <h3>Smart Health Management with NFC</h3>
+          <p>A role-based health records app where patients, doctors and emergency responders access medical history and critical alerts via NFC cards, with AI drug-interaction warnings when prescribing.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">NFC</span><span class="chip">LightGBM</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Smart-health/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
+        </article>
+
+        <article class="project reveal" data-cat="web group">
+          <div class="tag-row"><div class="tag-cat">Web / Django</div><span class="badge">Group</span></div>
+          <h3>Webzome Website Builder</h3>
+          <p>A no-code platform where users pick a template, customise sections through a built-in CMS and publish multi-tenant websites on instant subdomains, with Razorpay subscriptions.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">MySQL</span><span class="chip">Razorpay</span><span class="chip">Bootstrap</span></div>
+          <div class="project-links"><a href="https://shiransk55.github.io/GitProjects/Webzome-Website-builder/" target="_blank" rel="noopener">Live demo &#8599;</a></div>
         </article>
 
       </div>
